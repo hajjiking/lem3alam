@@ -1,0 +1,12 @@
+If:
+  PathMatch: flutter_app/android/linux/.*
+Diagnostics:
+  Suppress: '*'
+Index:
+  Background: Skip
+---
+If:
+  PathMatch: flutter_app/windows/.*
+CompileFlags:
+  Add:
+    - -Ic:/flutter/bin/cache/artifacts/engine/windows-x64/cpp_client_wrapper/include
